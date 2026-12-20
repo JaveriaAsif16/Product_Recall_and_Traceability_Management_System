@@ -1,14 +1,14 @@
-# *Phase 6: Physical Database Implementation*
+# Phase 6: Physical Database Implementation
 
 ---
 
-## *Overview*
+## Overview
 
 This phase describes the physical implementation of the relational database in PostgreSQL, including table creation, constraint implementation, sample data insertion, and verification of database structure and integrity.
 
 ---
 
-## *Contents*
+## Contents
 
 - DDL Scripts and Table Creation
 - Column Definitions and Constraints
